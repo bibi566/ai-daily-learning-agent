@@ -1,0 +1,12 @@
+# Local learner state and generated output (do not commit)
+state/
+plans/
+reports/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
